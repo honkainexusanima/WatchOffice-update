@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "size": 655349,
-  "sha256": "5f9412af2554ccc53d3227f8c02bc4eb7418df72c90219ee3f5ed869ed76d0e6",
-  "apkUrl": "https://aka.doubaocdn.com/s/lHAMwtERvJ",
-  "notes": "手表办公三件套 v1.1.0：文字（Word）/ 表格（Excel）/ 演示（PPT）离线编辑补全 + 软件更新。",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "size": 658427,
+  "sha256": "9d4da125f006b4e55ab9ea2f7dd5d997092da8f1fb5d642de113dd164029b1a6",
+  "apkUrl": "https://aka.doubaocdn.com/s/Bn8ZZ0FEdz",
+  "notes": "手表办公三件套 v1.2.0：文字（Word）/ 表格（Excel）/ 演示（PPT）离线编辑补全（下划线颜色、冻结首行/首列、清除单元格、版式、备注）+ 软件更新。",
   "updated": "2026-12-14"
 }
