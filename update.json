@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8.0",
-  "size": 673979,
-  "sha256": "832a51400213627d5efc5ed6a76c7fa31a1d8941a3f8c291ab2c7e25045885a4",
-  "apkUrl": "https://aka.doubaocdn.com/s/IW86CC05Iy",
-  "notes": "手表办公三件套 v1.8.0：文字（Word）字距紧凑/标准/宽松；表格（Excel）区域函数 PRODUCT 乘积、COUNTA 非空计数；演示（PPT）正文上标/下标，样式随文档保存回读；含软件更新。",
+  "versionCode": 10,
+  "versionName": "1.9.0",
+  "size": 674543,
+  "sha256": "6f9ec972c088bcd64375d5f63159644cd3ebe3cdb820355ca4f7e6a869519ad9",
+  "apkUrl": "https://aka.doubaocdn.com/s/pnFKrBl8sh",
+  "notes": "手表办公三件套 v1.9.0：表格（Excel）单值函数 SIN/COS/TAN、NOT 逻辑取反、RAND 随机数；演示（PPT）正文数字编号；文字（Word）插入符号库扩充；含软件更新。",
   "updated": "2026-12-14"
 }
