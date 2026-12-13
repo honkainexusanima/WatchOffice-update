@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
-  "size": 669574,
-  "sha256": "f499145ba9e56dae1236fb4848f14768706205904fe46c768dc0589ef8f573ce",
-  "apkUrl": "https://aka.doubaocdn.com/s/kO2JX7e7T9",
-  "notes": "手表办公三件套 v1.6.0：文字（Word）/ 表格（Excel）/ 演示（PPT）离线编辑补全（文字插入日期时间、统计详情；表格函数 ROUND/EVEN/ODD/PI/MOD/ISODD 与千位分隔格式；演示标题加粗、标题字号）+ 软件更新。",
+  "versionCode": 8,
+  "versionName": "1.7.0",
+  "size": 672835,
+  "sha256": "646104f673de403af30a8883bd78b1ed605431300ea48bb734401513db3c1054",
+  "apkUrl": "https://aka.doubaocdn.com/s/yMSTaU7Hvn",
+  "notes": "手表办公三件套 v1.7.0：文字（Word）字符水平缩放三档；表格（Excel）按列去重、网格线开关、行列转置；演示（PPT）正文行距循环、标题斜体，样式随文档保存回读；含软件更新。",
   "updated": "2026-12-14"
 }
