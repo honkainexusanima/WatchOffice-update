@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "size": 664303,
-  "sha256": "1fc2a8ec82476f06db22fe64c9b17a8198358e0ca1e91ae0bd7ea626dc8396d7",
-  "apkUrl": "https://aka.doubaocdn.com/s/BPeHhp3eCH",
-  "notes": "手表办公三件套 v1.4.0：文字（Word）/ 表格（Excel）/ 演示（PPT）离线编辑补全（表格横排对齐、查找替换、隐藏行列与全显；演示删除线、字体颜色、项目符号）+ 软件更新。",
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "size": 665383,
+  "sha256": "f907411b0ffe2593a9d852834dcff1832461e36dc8488c93624e3906e667684f",
+  "apkUrl": "https://aka.doubaocdn.com/s/fJ1HdsNDGs",
+  "notes": "手表办公三件套 v1.5.0：文字（Word）/ 表格（Excel）/ 演示（PPT）离线编辑补全（表格单值函数 ABS/INT/SQRT/SIGN/LEN；演示标题字体颜色、标题对齐）+ 软件更新。",
   "updated": "2026-12-14"
 }
