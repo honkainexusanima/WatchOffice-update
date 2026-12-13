@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9.0",
-  "size": 674543,
-  "sha256": "6f9ec972c088bcd64375d5f63159644cd3ebe3cdb820355ca4f7e6a869519ad9",
-  "apkUrl": "https://aka.doubaocdn.com/s/pnFKrBl8sh",
-  "notes": "手表办公三件套 v1.9.0：表格（Excel）单值函数 SIN/COS/TAN、NOT 逻辑取反、RAND 随机数；演示（PPT）正文数字编号；文字（Word）插入符号库扩充；含软件更新。",
+  "versionCode": 11,
+  "versionName": "1.10.0",
+  "size": 676696,
+  "sha256": "929e1e39f43e0882cb8a969bebc850d1eab459dbf48746601fdce4e4c50e9895",
+  "apkUrl": "https://aka.doubaocdn.com/s/iujwV2aFOf",
+  "notes": "手表办公三件套 v1.10.0：文字（Word）查找支持上一处/下一处循环定位；表格（Excel）新增 TRUE/FALSE 逻辑常量、NOW/TODAY 日期时间、ROWS 区域行数；演示（PPT）隐藏幻灯片、背景色应用到全部页；含软件更新。",
   "updated": "2026-12-14"
 }
