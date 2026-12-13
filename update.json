@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7.0",
-  "size": 672835,
-  "sha256": "646104f673de403af30a8883bd78b1ed605431300ea48bb734401513db3c1054",
-  "apkUrl": "https://aka.doubaocdn.com/s/yMSTaU7Hvn",
-  "notes": "手表办公三件套 v1.7.0：文字（Word）字符水平缩放三档；表格（Excel）按列去重、网格线开关、行列转置；演示（PPT）正文行距循环、标题斜体，样式随文档保存回读；含软件更新。",
+  "versionCode": 9,
+  "versionName": "1.8.0",
+  "size": 673979,
+  "sha256": "832a51400213627d5efc5ed6a76c7fa31a1d8941a3f8c291ab2c7e25045885a4",
+  "apkUrl": "https://aka.doubaocdn.com/s/IW86CC05Iy",
+  "notes": "手表办公三件套 v1.8.0：文字（Word）字距紧凑/标准/宽松；表格（Excel）区域函数 PRODUCT 乘积、COUNTA 非空计数；演示（PPT）正文上标/下标，样式随文档保存回读；含软件更新。",
   "updated": "2026-12-14"
 }
