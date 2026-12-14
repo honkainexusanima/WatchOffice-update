@@ -1,9 +1,9 @@
 {
-    "versionCode": 26,
-    "versionName": "1.25.0",
-    "size": 681208,
-    "sha256": "1602789dec473521abe0e2e175ae3e1aed6332940eaa8113f355922b98f1f8ea",
-    "apkUrl": "https://aka.doubaocdn.com/s/C6FQnlwkL3",
-    "notes": "手表办公三件套 v1.25.0：表格（Excel）新增第 k 大 LARGE、第 k 小 SMALL；含软件更新。",
+    "versionCode": 27,
+    "versionName": "1.26.0",
+    "size": 681502,
+    "sha256": "6416e3e435ea1f4973a8e9c804bf2cf7e358528915be7a7dea142761325fa064",
+    "apkUrl": "https://aka.doubaocdn.com/s/Fn7NmR3WUy",
+    "notes": "手表办公三件套 v1.26.0：表格（Excel）新增空单元格计数 COUNTBLANK、众数 MODE；含软件更新。",
     "updated": "2026-12-14"
 }
