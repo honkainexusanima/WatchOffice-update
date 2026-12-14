@@ -1,9 +1,9 @@
 {
-    "versionCode": 34,
-    "versionName": "1.33.0",
-    "size": 683640,
-    "sha256": "52ebe096f8a98f6d2daa26ef818e6a5201d779758fec0f75030681a0a0a56926",
-    "apkUrl": "https://aka.doubaocdn.com/s/vISeFjcwXB",
-    "notes": "手表办公三件套 v1.33.0：表格（Excel）新增 HLOOKUP 水平查找（精确匹配）；含软件更新。",
+    "versionCode": 35,
+    "versionName": "1.34.0",
+    "size": 683771,
+    "sha256": "b2c15eed74025dc8ae7be120222eb198a5e46a0cf47eab3e51a21cbe31acf033",
+    "apkUrl": "https://aka.doubaocdn.com/s/dCe6IIQQ6c",
+    "notes": "手表办公三件套 v1.34.0：表格（Excel）补全 VLOOKUP/HLOOKUP 近似匹配；含软件更新。",
     "updated": "2026-12-14"
 }
