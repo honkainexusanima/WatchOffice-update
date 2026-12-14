@@ -1,9 +1,9 @@
 {
-    "versionCode": 38,
-    "versionName": "1.37.0",
-    "size": 685189,
-    "sha256": "eae6af8ae220b238e1f4ebd3ad590be6207c59ec3fd602e6ada1dae9cc521183",
-    "apkUrl": "https://aka.doubaocdn.com/s/T3TuvsP4Sx",
-    "notes": "手表办公三件套 v1.37.0：表格（Excel）新增 ROUNDUP/ROUNDDOWN 向上 / 向下舍入函数；含软件更新。",
+    "versionCode": 39,
+    "versionName": "1.38.0",
+    "size": 685215,
+    "sha256": "4cc891cade54a22172815fafb5657c0a2f27678acf1b86fcd0cf57f4036bfda0",
+    "apkUrl": "https://aka.doubaocdn.com/s/uRUXn84LHX",
+    "notes": "手表办公三件套 v1.38.0：表格（Excel）新增 QUOTIENT 整除商函数；含软件更新。",
     "updated": "2026-12-14"
 }
