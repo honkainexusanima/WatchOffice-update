@@ -1,9 +1,9 @@
 {
-    "versionCode": 40,
-    "versionName": "1.39.0",
-    "size": 685358,
-    "sha256": "67bc18964151c1e5ac451b2a1e754d6420ddb5ce2f199bfe9e295f03aceb067f",
-    "apkUrl": "https://aka.doubaocdn.com/s/9ZDan9pidU",
-    "notes": "手表办公三件套 v1.39.0：表格（Excel）新增 REPT 文本重复函数；含软件更新。",
+    "versionCode": 41,
+    "versionName": "1.40.0",
+    "size": 685416,
+    "sha256": "b81e501d919dbd784a0a450cec49e54528c4139cbd0eeeff5a7e84296f2746c0",
+    "apkUrl": "https://aka.doubaocdn.com/s/qcsMMe0n4l",
+    "notes": "手表办公三件套 v1.40.0：表格（Excel）新增 FLOOR 倍数向下取整函数；含软件更新。",
     "updated": "2026-12-14"
 }
