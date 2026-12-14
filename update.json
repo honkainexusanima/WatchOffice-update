@@ -1,9 +1,9 @@
 {
-    "versionCode": 47,
-    "versionName": "1.46.0",
-    "size": 98156,
-    "sha256": "0422df9ed3133d1a462bf587e7f9fccf119336a09418c984c10a17dc5db09559",
-    "apkUrl": "https://aka.doubaocdn.com/s/u6cZHuCvKi",
-    "notes": "手表办公三件套 v1.46.0：表格填充颜色对话框新增无填充档，点击移除当前单元格背景色（背景色随表保存 / 回读）；含软件更新。",
+    "versionCode": 48,
+    "versionName": "1.47.0",
+    "size": 98424,
+    "sha256": "880c8bf53d6f58fc388f4218a255b2e5343b4a5287da5438d15742187585f0b7",
+    "apkUrl": "https://aka.doubaocdn.com/s/oZmK9CT6OL",
+    "notes": "手表办公三件套 v1.47.0：表格新增清格式按钮，一键移除当前选中格的数字格式与背景填充色、保留单元格内容；含软件更新。",
     "updated": "2026-12-14"
 }
