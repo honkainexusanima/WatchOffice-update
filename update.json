@@ -1,9 +1,9 @@
 {
-    "versionCode": 28,
-    "versionName": "1.27.0",
-    "size": 681855,
-    "sha256": "bbc54bb8396a3ec5193133c4bba1350472d8deef3b97d2809761c7ea0eb40bed",
-    "apkUrl": "https://aka.doubaocdn.com/s/wnrDytEUpw",
-    "notes": "手表办公三件套 v1.27.0：表格（Excel）新增四分位数 QUARTILE、百分位数 PERCENTILE（线性插值）；含软件更新。",
+    "versionCode": 29,
+    "versionName": "1.28.0",
+    "size": 682318,
+    "sha256": "a3379790796e97c29f337c3e6363a851edb147b108d10cace4d1f60845ddab6c",
+    "apkUrl": "https://aka.doubaocdn.com/s/0nVc2Mgynz",
+    "notes": "手表办公三件套 v1.28.0：表格（Excel）新增偏度 SKEW、峰度 KURT；含软件更新。",
     "updated": "2026-12-14"
 }
