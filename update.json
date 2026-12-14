@@ -1,9 +1,9 @@
 {
-    "versionCode": 36,
-    "versionName": "1.35.0",
-    "size": 684860,
-    "sha256": "fb7e1f275404a7912476063c3e105d815aebd5b9af6e7afa041bb966b5c8643f",
-    "apkUrl": "https://aka.doubaocdn.com/s/VCZyBeCeim",
-    "notes": "手表办公三件套 v1.35.0：表格（Excel）新增 IF 条件函数；含软件更新。",
+    "versionCode": 37,
+    "versionName": "1.36.0",
+    "size": 684951,
+    "sha256": "8b64ec0d4e296f9a625a9c49c72238decd590af3b507cb76586f998be87a5176",
+    "apkUrl": "https://aka.doubaocdn.com/s/CaTPsmo97o",
+    "notes": "手表办公三件套 v1.36.0：表格（Excel）新增 AND/OR 逻辑与或函数；含软件更新。",
     "updated": "2026-12-14"
 }
