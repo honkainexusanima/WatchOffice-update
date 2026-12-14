@@ -1,9 +1,9 @@
 {
-    "versionCode": 19,
-    "versionName": "1.18.0",
-    "size": 680309,
-    "sha256": "489c3d9546f3357f014492e26a97c2f2018f2464d9d81f70ac928deba91f9bf6",
-    "apkUrl": "https://aka.doubaocdn.com/s/oIANnYXMyy",
-    "notes": "手表办公三件套 v1.18.0：表格（Excel）新增第一类贝塞尔函数 BESSELJ、第一类修正贝塞尔函数 BESSELI；含软件更新。",
+    "versionCode": 20,
+    "versionName": "1.19.0",
+    "size": 680491,
+    "sha256": "e6bc08c7a42bc80c669a6f4bb1ae80802b3c0e6b4ae721d4cc46254b9db13542",
+    "apkUrl": "https://aka.doubaocdn.com/s/vWCeqUilmL",
+    "notes": "手表办公三件套 v1.19.0：表格（Excel）新增 N（数值化）、T（取文本）函数；含软件更新。",
     "updated": "2026-12-14"
 }
