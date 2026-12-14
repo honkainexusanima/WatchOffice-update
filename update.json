@@ -1,9 +1,9 @@
 {
-    "versionCode": 48,
-    "versionName": "1.47.0",
-    "size": 98424,
-    "sha256": "880c8bf53d6f58fc388f4218a255b2e5343b4a5287da5438d15742187585f0b7",
-    "apkUrl": "https://aka.doubaocdn.com/s/oZmK9CT6OL",
-    "notes": "手表办公三件套 v1.47.0：表格新增清格式按钮，一键移除当前选中格的数字格式与背景填充色、保留单元格内容；含软件更新。",
-    "updated": "2026-12-14"
+    "versionCode": 49,
+    "versionName": "1.48.0",
+    "size": 102101,
+    "sha256": "0930c01eeec6055adcc31bc8bd99f6a16ac4b977f888b619fa9867e936578d36",
+    "apkUrl": "https://aka.doubaocdn.com/s/BtqNoDVofe",
+    "notes": "手表办公三件套 v1.48.0：首页按手机 WPS 风格重做分类页——全部/文字文档/表格/演示文稿分类筛选，混合本地文件列表带类型标签，点文件直达对应编辑器，保留新建三入口；含软件更新。",
+    "updated": "2026-12-15"
 }
