@@ -1,9 +1,9 @@
 {
-    "versionCode": 15,
-    "versionName": "1.14.0",
-    "size": 679337,
-    "sha256": "220c177a3c102a89f132ba8b8913983f5ddb6a8509348ace1a07f13ecc6e0249",
-    "apkUrl": "https://aka.doubaocdn.com/s/W1EWBRu1JE",
-    "notes": "手表办公三件套 v1.14.0：表格（Excel）新增 LTRIM/RTRIM/ISREF/FORMULA 文本与引用判断函数；含软件更新。",
+    "versionCode": 16,
+    "versionName": "1.15.0",
+    "size": 679447,
+    "sha256": "eb854414e4cd89e101f250c76c9a68a0850eda37da0e7c1138bf9ab25dc9e149",
+    "apkUrl": "https://aka.doubaocdn.com/s/gg0deGVKoo",
+    "notes": "手表办公三件套 v1.15.0：表格（Excel）新增 FISHER/FISHERINV 变换函数；含软件更新。",
     "updated": "2026-12-14"
 }
