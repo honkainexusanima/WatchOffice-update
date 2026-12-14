@@ -1,9 +1,9 @@
 {
-    "versionCode": 14,
-    "versionName": "1.13.0",
-    "size": 679222,
-    "sha256": "57b0c48d4c155333b327ff7837ae1f50e71c46d5cb9fefb2ad128b5c6053146b",
-    "apkUrl": "https://aka.doubaocdn.com/s/1BgfEUoadE",
-    "notes": "手表办公三件套 v1.13.0：表格（Excel）新增 CHAR/CODE/CLEAN/TYPE/NA/LENB 文本与类型函数；含软件更新。",
+    "versionCode": 15,
+    "versionName": "1.14.0",
+    "size": 679337,
+    "sha256": "220c177a3c102a89f132ba8b8913983f5ddb6a8509348ace1a07f13ecc6e0249",
+    "apkUrl": "https://aka.doubaocdn.com/s/W1EWBRu1JE",
+    "notes": "手表办公三件套 v1.14.0：表格（Excel）新增 LTRIM/RTRIM/ISREF/FORMULA 文本与引用判断函数；含软件更新。",
     "updated": "2026-12-14"
 }
