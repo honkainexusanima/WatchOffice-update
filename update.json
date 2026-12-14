@@ -1,9 +1,9 @@
 {
-    "versionCode": 17,
-    "versionName": "1.16.0",
-    "size": 679754,
-    "sha256": "bd59ef05589a319854e5e28a7229b595c329ef4d6fc861413bd80483259586c9",
-    "apkUrl": "https://aka.doubaocdn.com/s/WLADQyH1ds",
-    "notes": "手表办公三件套 v1.16.0：表格（Excel）新增 ASC/JIS 全角半角转换函数；含软件更新。",
+    "versionCode": 18,
+    "versionName": "1.17.0",
+    "size": 679987,
+    "sha256": "282c3b7c48cefb97371c073d2f0947a9c83628a0b4d6cca2314fe9d1d4d8a23b",
+    "apkUrl": "https://aka.doubaocdn.com/s/DeyUuuld0S",
+    "notes": "手表办公三件套 v1.17.0：表格（Excel）新增 NORMSDIST 标准正态分布、ERFC 互补误差函数；含软件更新。",
     "updated": "2026-12-14"
 }
