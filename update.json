@@ -1,9 +1,9 @@
 {
-    "versionCode": 44,
-    "versionName": "1.43.0",
-    "size": 97460,
-    "sha256": "09ec7452372cacd3390004d45dab75082db611aba945cca0e79e4bb955ee770e",
-    "apkUrl": "https://aka.doubaocdn.com/s/RALoF6si4Y",
-    "notes": "手表办公三件套 v1.43.0：表格新增序列填充（以选中数值为基准向下生成等差序列，步长取上方相邻数值之差，非数值退化为向下复制）；含软件更新。",
+    "versionCode": 45,
+    "versionName": "1.44.0",
+    "size": 97545,
+    "sha256": "260b0ff8f6e6097ab80a2bca29f7e42f49716b9d83c85b0d0093c43a6f3ad6ab",
+    "apkUrl": "https://aka.doubaocdn.com/s/REuoa0VmIX",
+    "notes": "手表办公三件套 v1.44.0：表格数字格式新增科学记数档（常规/百分比/货币/千位分隔/科学记数循环切换，数值以 %.2E 科学计数法显示）；含软件更新。",
     "updated": "2026-12-14"
 }
