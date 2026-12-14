@@ -1,9 +1,9 @@
 {
-    "versionCode": 42,
-    "versionName": "1.41.0",
-    "size": 95757,
-    "sha256": "ac2510c9dbd3d1566aa82f5fcb4116e61255281c66b16d2a2602b9c97871e9d6",
-    "apkUrl": "https://aka.doubaocdn.com/s/NiYAvUPGvP",
-    "notes": "手表办公三件套 v1.41.0：开启 R8 代码收缩与资源压缩，清理未用字符串/颜色及局部冗余（未删减任何既有功能）；含软件更新。",
+    "versionCode": 43,
+    "versionName": "1.42.0",
+    "size": 97084,
+    "sha256": "ecaac982d6381d1d6de85e208a6b33028a81bfbebaa44ad218961cd5fc14f87b",
+    "apkUrl": "https://aka.doubaocdn.com/s/QhQqJbzIEP",
+    "notes": "手表办公三件套 v1.42.0：表格新增四向数据填充（向下/向上/向右/向左复制邻近非空值到连续空白格）；含软件更新。",
     "updated": "2026-12-14"
 }
