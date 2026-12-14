@@ -1,9 +1,9 @@
 {
-    "versionCode": 21,
-    "versionName": "1.20.0",
-    "size": 680480,
-    "sha256": "748b303ac32453acf005ea7116ef0948f6005d1fe578304fb8f5fd316cf08f2f",
-    "apkUrl": "https://aka.doubaocdn.com/s/vVYldxd6UT",
-    "notes": "手表办公三件套 v1.20.0：表格（Excel）新增第二类修正贝塞尔函数 BESSELK（阶 0–2）；含软件更新。",
+    "versionCode": 22,
+    "versionName": "1.21.0",
+    "size": 680649,
+    "sha256": "88a4dce4b4209c3523cdd55ad57cba296c918a142ff006881e5641f8b967a9b3",
+    "apkUrl": "https://aka.doubaocdn.com/s/ZnHK97B4Se",
+    "notes": "手表办公三件套 v1.21.0：表格（Excel）新增对数伽马函数 GAMMALN（ln Γ(x)，x>0）；含软件更新。",
     "updated": "2026-12-14"
 }
