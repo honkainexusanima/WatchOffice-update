@@ -1,9 +1,9 @@
 {
-    "versionCode": 41,
-    "versionName": "1.40.0",
-    "size": 685416,
-    "sha256": "b81e501d919dbd784a0a450cec49e54528c4139cbd0eeeff5a7e84296f2746c0",
-    "apkUrl": "https://aka.doubaocdn.com/s/qcsMMe0n4l",
-    "notes": "手表办公三件套 v1.40.0：表格（Excel）新增 FLOOR 倍数向下取整函数；含软件更新。",
+    "versionCode": 42,
+    "versionName": "1.41.0",
+    "size": 95757,
+    "sha256": "ac2510c9dbd3d1566aa82f5fcb4116e61255281c66b16d2a2602b9c97871e9d6",
+    "apkUrl": "https://aka.doubaocdn.com/s/NiYAvUPGvP",
+    "notes": "手表办公三件套 v1.41.0：开启 R8 代码收缩与资源压缩，清理未用字符串/颜色及局部冗余（未删减任何既有功能）；含软件更新。",
     "updated": "2026-12-14"
 }
