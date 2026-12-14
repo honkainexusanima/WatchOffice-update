@@ -1,9 +1,9 @@
 {
-    "versionCode": 29,
-    "versionName": "1.28.0",
-    "size": 682318,
-    "sha256": "a3379790796e97c29f337c3e6363a851edb147b108d10cace4d1f60845ddab6c",
-    "apkUrl": "https://aka.doubaocdn.com/s/0nVc2Mgynz",
-    "notes": "手表办公三件套 v1.28.0：表格（Excel）新增偏度 SKEW、峰度 KURT；含软件更新。",
+    "versionCode": 30,
+    "versionName": "1.29.0",
+    "size": 682528,
+    "sha256": "2343d2abde074f97cf6f9badca13aaa3e183c7577e8223995fbdffaf7a95a4d3",
+    "apkUrl": "https://aka.doubaocdn.com/s/vgcfUGhcN3",
+    "notes": "手表办公三件套 v1.29.0：表格（Excel）新增文本截取 LEFT/RIGHT/MID 与文本连接 CONCATENATE；含软件更新。",
     "updated": "2026-12-14"
 }
