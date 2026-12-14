@@ -1,9 +1,9 @@
 {
-    "versionCode": 12,
-    "versionName": "1.11.0",
-    "size": 677972,
-    "sha256": "bf48e7b730785da96bb4627f64a9e97f0ec1d7b914ed501b7009b814781d1f9f",
-    "apkUrl": "https://aka.doubaocdn.com/s/msMSfd4PrH",
-    "notes": "手表办公三件套 v1.11.0：文字（Word）正文文本阴影开关；表格（Excel）新增 EXP/LN/FACT/ACOS/ASIN/ATAN/SINH/COSH/TANH 函数；演示（PPT）正文文本阴影开关；含软件更新。",
+    "versionCode": 13,
+    "versionName": "1.12.0",
+    "size": 678856,
+    "sha256": "ad03e91bbb9dae0f007cd0fba6c06d844bc42a5d8f9ec3a26e399ca6cf48a285",
+    "apkUrl": "https://aka.doubaocdn.com/s/R50wjVoEwP",
+    "notes": "手表办公三件套 v1.12.0：表格（Excel）新增 LOWER/UPPER/PROPER/TRIM/ISERR/ISNA/VALUE 文本与信息函数；演示（PPT）新增标题下划线开关；含软件更新。",
     "updated": "2026-12-14"
 }
