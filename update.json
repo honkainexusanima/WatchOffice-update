@@ -1,9 +1,9 @@
 {
-    "versionCode": 23,
-    "versionName": "1.22.0",
-    "size": 680916,
-    "sha256": "855b32f53625b2f0a4da91d7ec73a5b1b915959776a7b3fa91d2fcae30b251af",
-    "apkUrl": "https://aka.doubaocdn.com/s/YV30bf4ACl",
-    "notes": "手表办公三件套 v1.22.0：表格（Excel）新增样本/总体方差与标准差 VAR/VARP/STDEV/STDEVP；含软件更新。",
+    "versionCode": 24,
+    "versionName": "1.23.0",
+    "size": 681107,
+    "sha256": "444d0a39e39ed20dcc04a639849561a343f92cc790e897d5c9799ca64c6c2b42",
+    "apkUrl": "https://aka.doubaocdn.com/s/YVlxxajNQh",
+    "notes": "手表办公三件套 v1.23.0：表格（Excel）新增中位数 MEDIAN、常用对数 LOG10、乘幂 POWER、反双曲余弦 ACOSH；含软件更新。",
     "updated": "2026-12-14"
 }
