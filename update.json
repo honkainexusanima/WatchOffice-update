@@ -1,9 +1,9 @@
 {
-    "versionCode": 30,
-    "versionName": "1.29.0",
-    "size": 682528,
-    "sha256": "2343d2abde074f97cf6f9badca13aaa3e183c7577e8223995fbdffaf7a95a4d3",
-    "apkUrl": "https://aka.doubaocdn.com/s/vgcfUGhcN3",
-    "notes": "手表办公三件套 v1.29.0：表格（Excel）新增文本截取 LEFT/RIGHT/MID 与文本连接 CONCATENATE；含软件更新。",
+    "versionCode": 31,
+    "versionName": "1.30.0",
+    "size": 682849,
+    "sha256": "77c546c5e3321923e1c3eaef207d7158c794c5de19ef00e51af19c8e1d5f23df",
+    "apkUrl": "https://aka.doubaocdn.com/s/CdeLgVqxPy",
+    "notes": "手表办公三件套 v1.30.0：表格（Excel）新增文本查找 FIND/SEARCH 与文本替换 SUBSTITUTE；含软件更新。",
     "updated": "2026-12-14"
 }
