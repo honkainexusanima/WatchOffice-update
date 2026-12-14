@@ -1,9 +1,9 @@
 {
-    "versionCode": 13,
-    "versionName": "1.12.0",
-    "size": 678856,
-    "sha256": "ad03e91bbb9dae0f007cd0fba6c06d844bc42a5d8f9ec3a26e399ca6cf48a285",
-    "apkUrl": "https://aka.doubaocdn.com/s/R50wjVoEwP",
-    "notes": "手表办公三件套 v1.12.0：表格（Excel）新增 LOWER/UPPER/PROPER/TRIM/ISERR/ISNA/VALUE 文本与信息函数；演示（PPT）新增标题下划线开关；含软件更新。",
+    "versionCode": 14,
+    "versionName": "1.13.0",
+    "size": 679222,
+    "sha256": "57b0c48d4c155333b327ff7837ae1f50e71c46d5cb9fefb2ad128b5c6053146b",
+    "apkUrl": "https://aka.doubaocdn.com/s/1BgfEUoadE",
+    "notes": "手表办公三件套 v1.13.0：表格（Excel）新增 CHAR/CODE/CLEAN/TYPE/NA/LENB 文本与类型函数；含软件更新。",
     "updated": "2026-12-14"
 }
