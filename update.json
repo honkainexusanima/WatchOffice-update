@@ -1,9 +1,9 @@
 {
-    "versionCode": 24,
-    "versionName": "1.23.0",
-    "size": 681107,
-    "sha256": "444d0a39e39ed20dcc04a639849561a343f92cc790e897d5c9799ca64c6c2b42",
-    "apkUrl": "https://aka.doubaocdn.com/s/YVlxxajNQh",
-    "notes": "手表办公三件套 v1.23.0：表格（Excel）新增中位数 MEDIAN、常用对数 LOG10、乘幂 POWER、反双曲余弦 ACOSH；含软件更新。",
+    "versionCode": 25,
+    "versionName": "1.24.0",
+    "size": 681277,
+    "sha256": "4ca7c32ddd7dada609fb0d6c907de13dae7cfd43d4209294bf86420ec8a03630",
+    "apkUrl": "https://aka.doubaocdn.com/s/h1swnowsY5",
+    "notes": "手表办公三件套 v1.24.0：表格（Excel）新增区域列数 COLUMNS、行号 ROW、列号 COLUMN、双倍阶乘 FACTDOUBLE；含软件更新。",
     "updated": "2026-12-14"
 }
