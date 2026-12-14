@@ -1,9 +1,9 @@
 {
-    "versionCode": 46,
-    "versionName": "1.45.0",
-    "size": 97966,
-    "sha256": "f37ee0d6f40942b27d022f0a728811ab3407fe184420dc5a4174341bce8ca141",
-    "apkUrl": "https://aka.doubaocdn.com/s/i9r6tROoLF",
-    "notes": "手表办公三件套 v1.45.0：文档页新增清理空格空段功能（去除各段首尾空格并删除空白段落，保留列表前缀，纳入撤销栈）；含软件更新。",
+    "versionCode": 47,
+    "versionName": "1.46.0",
+    "size": 98156,
+    "sha256": "0422df9ed3133d1a462bf587e7f9fccf119336a09418c984c10a17dc5db09559",
+    "apkUrl": "https://aka.doubaocdn.com/s/u6cZHuCvKi",
+    "notes": "手表办公三件套 v1.46.0：表格填充颜色对话框新增无填充档，点击移除当前单元格背景色（背景色随表保存 / 回读）；含软件更新。",
     "updated": "2026-12-14"
 }
