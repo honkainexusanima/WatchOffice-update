@@ -1,9 +1,9 @@
 {
-    "versionCode": 22,
-    "versionName": "1.21.0",
-    "size": 680649,
-    "sha256": "88a4dce4b4209c3523cdd55ad57cba296c918a142ff006881e5641f8b967a9b3",
-    "apkUrl": "https://aka.doubaocdn.com/s/ZnHK97B4Se",
-    "notes": "手表办公三件套 v1.21.0：表格（Excel）新增对数伽马函数 GAMMALN（ln Γ(x)，x>0）；含软件更新。",
+    "versionCode": 23,
+    "versionName": "1.22.0",
+    "size": 680916,
+    "sha256": "855b32f53625b2f0a4da91d7ec73a5b1b915959776a7b3fa91d2fcae30b251af",
+    "apkUrl": "https://aka.doubaocdn.com/s/YV30bf4ACl",
+    "notes": "手表办公三件套 v1.22.0：表格（Excel）新增样本/总体方差与标准差 VAR/VARP/STDEV/STDEVP；含软件更新。",
     "updated": "2026-12-14"
 }
