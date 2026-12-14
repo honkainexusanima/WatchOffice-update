@@ -1,9 +1,9 @@
 {
-    "versionCode": 32,
-    "versionName": "1.31.0",
-    "size": 683120,
-    "sha256": "cdc12c2844e665f0ebce64045e03012dc7648308d27fb2f00156b091aa083310",
-    "apkUrl": "https://aka.doubaocdn.com/s/3mgovp9tyc",
-    "notes": "手表办公三件套 v1.31.0：表格（Excel）新增按位置替换 REPLACE；含软件更新。",
+    "versionCode": 33,
+    "versionName": "1.32.0",
+    "size": 683486,
+    "sha256": "30a787a772150d110eccd1eca4b0eaf4d3cd67407f7e5fe9df1d1364aee560de",
+    "apkUrl": "https://aka.doubaocdn.com/s/omIEUeVfQP",
+    "notes": "手表办公三件套 v1.32.0：表格（Excel）新增 VLOOKUP 垂直查找（精确匹配）；含软件更新。",
     "updated": "2026-12-14"
 }
