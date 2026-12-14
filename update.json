@@ -1,9 +1,9 @@
 {
-    "versionCode": 27,
-    "versionName": "1.26.0",
-    "size": 681502,
-    "sha256": "6416e3e435ea1f4973a8e9c804bf2cf7e358528915be7a7dea142761325fa064",
-    "apkUrl": "https://aka.doubaocdn.com/s/Fn7NmR3WUy",
-    "notes": "手表办公三件套 v1.26.0：表格（Excel）新增空单元格计数 COUNTBLANK、众数 MODE；含软件更新。",
+    "versionCode": 28,
+    "versionName": "1.27.0",
+    "size": 681855,
+    "sha256": "bbc54bb8396a3ec5193133c4bba1350472d8deef3b97d2809761c7ea0eb40bed",
+    "apkUrl": "https://aka.doubaocdn.com/s/wnrDytEUpw",
+    "notes": "手表办公三件套 v1.27.0：表格（Excel）新增四分位数 QUARTILE、百分位数 PERCENTILE（线性插值）；含软件更新。",
     "updated": "2026-12-14"
 }
