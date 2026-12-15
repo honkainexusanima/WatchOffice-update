@@ -1,9 +1,9 @@
 {
-    "versionCode": 49,
-    "versionName": "1.48.0",
-    "size": 102101,
-    "sha256": "0930c01eeec6055adcc31bc8bd99f6a16ac4b977f888b619fa9867e936578d36",
-    "apkUrl": "https://aka.doubaocdn.com/s/BtqNoDVofe",
-    "notes": "手表办公三件套 v1.48.0：首页按手机 WPS 风格重做分类页——全部/文字文档/表格/演示文稿分类筛选，混合本地文件列表带类型标签，点文件直达对应编辑器，保留新建三入口；含软件更新。",
+    "versionCode": 50,
+    "versionName": "1.49.0",
+    "size": 103713,
+    "sha256": "0dc49d8c48747abb32318ff3c4fea79b013703103ebe26337fd59bcc955605c6",
+    "apkUrl": "https://aka.doubaocdn.com/s/g2LJyLFpzx",
+    "notes": "手表办公三件套 v1.49.0：编辑器工具栏改为 WPS 页签分组——文件/开始/插入/审阅/视图，按文档、表格、演示各组件定页签；文件页签放打开/保存，开始页签放格式与剪贴板，插入页签放符号/日期/行列/背景，审阅页签放查找/替换/统计，视图页签放冻结/隐藏/网格；点页签切换工具组并高亮当前页签。含软件更新。",
     "updated": "2026-12-15"
 }
