@@ -1,9 +1,9 @@
 {
-    "versionCode": 51,
-    "versionName": "1.50.0",
-    "size": 105023,
-    "sha256": "a8722c87940345d51e9873a19958a85ae76d48ef89b768ff2e1d4d0d406fdeca",
-    "apkUrl": "https://aka.doubaocdn.com/s/nSXSLmfUkB",
-    "notes": "手表办公三件套 v1.50.0：编辑器在 WPS 一级页签（文件/开始/插入/审阅/视图）基础上增加二级分类面板——开始页签按字体/段落/列表/剪贴板、正文格式/标题格式/版式、剪贴板/整理/格式/筛选等分组，每组带小标题与横滚工具条；插入页签按页面/填充/背景分组，贴近手机 WPS 工具面板分类。含软件更新。",
+    "versionCode": 52,
+    "versionName": "1.51.0",
+    "size": 105843,
+    "sha256": "6c979974e3cb5f4c2bb93f7fe5e6275f858c57a97e8befb94431e7b25201c6b5",
+    "apkUrl": "https://aka.doubaocdn.com/s/bdrILnEUSD",
+    "notes": "手表办公三件套 v1.51.0：表格函数扩充——角度换算 DEGREES/RADIANS；类型判断 ISNUMBER/ISTEXT/ISBLANK/ISLOGICAL；精确比较 EXACT（区分大小写、不去空格）；日期分量 YEAR/MONTH/DAY/WEEKDAY（1=周日至 7=周六）。含软件更新。",
     "updated": "2026-12-16"
 }
