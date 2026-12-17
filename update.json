@@ -1,9 +1,9 @@
 {
-    "versionCode": 53,
-    "versionName": "1.52.0",
-    "size": 106548,
-    "sha256": "01eef93374d38260ecaedc68a0dd2a5c4ee61ed65647ceee078e070bea3be1b1",
-    "apkUrl": "https://aka.doubaocdn.com/s/sjmbGtURcc",
-    "notes": "手表办公三件套 v1.52.0：表格函数扩充——截断 TRUNC、π 倍开方 SQRTPI；最大公约数 GCD / 最小公倍数 LCM；时间分量 HOUR/MINUTE/SECOND；非文本判断 ISNONTEXT。含软件更新。",
+    "versionCode": 54,
+    "versionName": "1.53.0",
+    "size": 106788,
+    "sha256": "d6cfcc67d4111206dc47fde7fec1b673d7a3d30f41b629f6f7383184a2670a92",
+    "apkUrl": "https://aka.doubaocdn.com/s/PXNHQBYjFH",
+    "notes": "手表办公三件套 v1.53.0：表格函数扩充——两参反正切 ATAN2(y,x)；几何平均 GEOMEAN；调和平均 HARMEAN。含软件更新。",
     "updated": "2026-12-17"
 }
