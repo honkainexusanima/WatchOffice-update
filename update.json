@@ -1,9 +1,9 @@
 {
-    "versionCode": 52,
-    "versionName": "1.51.0",
-    "size": 105843,
-    "sha256": "6c979974e3cb5f4c2bb93f7fe5e6275f858c57a97e8befb94431e7b25201c6b5",
-    "apkUrl": "https://aka.doubaocdn.com/s/bdrILnEUSD",
-    "notes": "手表办公三件套 v1.51.0：表格函数扩充——角度换算 DEGREES/RADIANS；类型判断 ISNUMBER/ISTEXT/ISBLANK/ISLOGICAL；精确比较 EXACT（区分大小写、不去空格）；日期分量 YEAR/MONTH/DAY/WEEKDAY（1=周日至 7=周六）。含软件更新。",
-    "updated": "2026-12-16"
+    "versionCode": 53,
+    "versionName": "1.52.0",
+    "size": 106548,
+    "sha256": "01eef93374d38260ecaedc68a0dd2a5c4ee61ed65647ceee078e070bea3be1b1",
+    "apkUrl": "https://aka.doubaocdn.com/s/sjmbGtURcc",
+    "notes": "手表办公三件套 v1.52.0：表格函数扩充——截断 TRUNC、π 倍开方 SQRTPI；最大公约数 GCD / 最小公倍数 LCM；时间分量 HOUR/MINUTE/SECOND；非文本判断 ISNONTEXT。含软件更新。",
+    "updated": "2026-12-17"
 }
